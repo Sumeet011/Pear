@@ -217,5 +217,4 @@ For technical analysis, animation breakdown, resource loading troubleshooting, a
 
 Recreated by Artgineer
 
-- [GitHub](https://github.com/amasun?tab=repositories)
-- [Xiaohongshu](https://www.xiaohongshu.com/user/profile/5c094b50f7e8b948da476607)
+- [GitHub]([https://github.com/amasun?tab=repositories](https://github.com/Sumeet011/)
